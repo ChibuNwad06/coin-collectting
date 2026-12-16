@@ -20,7 +20,7 @@ public class CoinCollection : MonoBehaviour
 
     void Update()
     {
-        // R to restart after winning
+        // R button on keyboard will restart after player wins
         if (won && Keyboard.current.rKey.wasPressedThisFrame)
         {
             Time.timeScale = 1f;
@@ -47,7 +47,7 @@ public class CoinCollection : MonoBehaviour
 
     void OnGUI()
     {
-        // build styles once, not every frame
+        
         if (hud == null)
         {
             hud = new GUIStyle(GUI.skin.label) { fontSize = 28, alignment = TextAnchor.UpperRight };
